@@ -1,0 +1,28 @@
+# ==============================
+# HTRU2 Pulsar Classification Config
+# ==============================
+
+seed: 42
+target: Target
+test_size: 0.2
+scaler: standard
+class_weight: auto
+
+# ---- Cross-validation ----
+cv:
+  n_splits: 5
+  shuffle: true
+  stratified: true
+
+# ---- Metrics to calculate ----
+metrics:
+  - roc_auc
+  - average_precision
+  - f1
+
+# ---- File paths ----
+paths:
+  raw: data/htru2.csv
+  model_dir: models/
+
+# ---- Mod
